@@ -1,0 +1,34 @@
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+
+# Ambiente / segredos
+.env
+*.env
+
+# Dados gerados em runtime
+*.db
+*.sqlite
+*.sqlite3
+dags/coffee2_dados.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Docker
+docker-compose.override.yaml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
