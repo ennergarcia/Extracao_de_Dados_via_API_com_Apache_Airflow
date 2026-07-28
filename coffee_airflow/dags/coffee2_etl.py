@@ -15,7 +15,7 @@ def coffee_extrai_dados_api():
     hoje = datetime.datetime.now()
     
     # Fazendo uma solicitação GET para a API do tempo (coloque aqui sua chave da API)
-    dados_api = requests.get("https://www.alphavantage.co/query?function=COFFEE&interval=monthly&apikey=65TYTRBKD9Q6ED7Q")
+    dados_api = requests.get("https://www.alphavantage.co/query?function=COFFEE&interval=monthly&apikey=["ALPHAVANTAGE_API_KEY"]")
 
     # Convertendo a resposta da API em JSON
     coffee_dados = dados_api.json()
