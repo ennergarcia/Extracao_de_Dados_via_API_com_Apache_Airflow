@@ -98,13 +98,9 @@ API_KEY = os.environ["ALPHAVANTAGE_API_KEY"]
 | `unit` | Unidade de medida |
 | `timestamp_coleta` | Data/hora em que o registro foi coletado |
 
-## 📈 Possíveis evoluções
+---
 
-- Substituir a checagem de qualidade por validações mais robustas (ex.: `Great Expectations`)
-- Trocar o SQLite por um banco relacional gerenciado
-- Adicionar testes automatizados para as funções de ETL
-- Construir um dashboard de visualização (Power BI) sobre o histórico coletado
+### 👨‍💻 Autoria e Notas Finais
 
-## 👤 Autor
-
-**Enner Sebastiao Garcia**
+* **Por:** Enner Sebastião Garcia
+* **Nota:** Todas as imagens foram produzidas por IA.
