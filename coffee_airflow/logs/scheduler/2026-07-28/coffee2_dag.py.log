@@ -1,0 +1,7 @@
+[2026-07-28T18:06:42.545+0000] {processor.py:161} INFO - Started process (PID=336) to work on /opt/airflow/dags/coffee2_dag.py
+[2026-07-28T18:06:42.546+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/coffee2_dag.py for tasks to queue
+[2026-07-28T18:06:42.547+0000] {logging_mixin.py:188} INFO - [2026-07-28T18:06:42.547+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/coffee2_dag.py
+[2026-07-28T18:06:42.820+0000] {processor.py:840} INFO - DAG(s) 'coffee2_dag' retrieved from /opt/airflow/dags/coffee2_dag.py
+[2026-07-28T18:06:42.871+0000] {logging_mixin.py:188} INFO - [2026-07-28T18:06:42.870+0000] {dag.py:3033} INFO - Sync 1 DAGs
+[2026-07-28T18:06:42.878+0000] {logging_mixin.py:188} INFO - [2026-07-28T18:06:42.878+0000] {dag.py:3820} INFO - Setting next_dagrun for coffee2_dag to 2026-07-28T18:06:42.817336+00:00, run_after=2026-07-28T19:06:42.817336+00:00
+[2026-07-28T18:06:42.883+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/coffee2_dag.py took 0.341 seconds

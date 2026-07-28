@@ -1,0 +1,5 @@
+[2026-07-28T18:06:42.545+0000] {processor.py:161} INFO - Started process (PID=337) to work on /opt/airflow/dags/coffee2_etl.py
+[2026-07-28T18:06:42.547+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/coffee2_etl.py for tasks to queue
+[2026-07-28T18:06:42.548+0000] {logging_mixin.py:188} INFO - [2026-07-28T18:06:42.548+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/coffee2_etl.py
+[2026-07-28T18:06:42.815+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/coffee2_etl.py
+[2026-07-28T18:06:42.834+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/coffee2_etl.py took 0.291 seconds
